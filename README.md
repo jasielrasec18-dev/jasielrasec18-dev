@@ -65,6 +65,7 @@ Além dos projetos de estudo, já atuei em **projetos reais para clientes** como
 
 - 🎓 **Desenvolvimento Web Full Stack** — Dev em Dobro
 - 📜 **DevQuest Front-end** (80h+) — DevQuest
+- 📜 **DevQuest Back-end** (20h+) — DevQuest
 - 📜 **Automações com n8n** — DevQuest
 - 📜 **Freela com IA** (34h) — DevQuest
 
