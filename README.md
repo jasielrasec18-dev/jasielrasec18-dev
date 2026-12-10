@@ -1,7 +1,7 @@
 <h1 align="center">Olá, eu sou o Jasiel Rasec 👋</h1>
 
 <p align="center">
-  <b>Desenvolvedor Full Stack</b> · React · TypeScript · Node.js · PostgreSQL<br/>
+  <b>Desenvolvedor Full Stack</b> · React · TypeScript · Next.js · Node.js · PostgreSQL | Automações com IA e n8m<br/>
   📍 Petrolina - PE, Brasil
 </p>
 
