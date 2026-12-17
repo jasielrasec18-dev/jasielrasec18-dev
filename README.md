@@ -34,7 +34,7 @@ Além dos projetos de estudo, já atuei em **projetos reais para clientes** como
 | 🖼️ **[NFT Marketplace](https://github.com/jasielrasec18-dev/nft-marketplace)** | Marketplace de NFTs com rotas tipadas, cache de requisições, validação e APIs simuladas | React, TanStack Router, React Query, Zod, MSW |
 | 🏛️ **[Aura Studio](https://jasielrasec18-dev.github.io/aura-studio/)** | Landing page de um estúdio de arquitetura com foco em interface profissional e responsiva | HTML, CSS, JavaScript |
 
-➡️ Veja todos os projetos no meu [portfólio](https://jasielrasec18-dev-portfolio-jasiel-mu.vercel.app/).
+➡️ Veja todos os projetos no meu [portfólio](https://portfolio-jasiel-rasec-2.vercel.app/).
 
 ---
 
